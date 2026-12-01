@@ -1,0 +1,80 @@
+TASK 3: MODEL SELECTION AND COMPARISON
+
+1. DATASET INFORMATION
+
+Total Dataset Records: 4521
+
+Dataset Split:
+- Training Records: 2712 (60%)
+- Validation Records: 904 (20%)
+- Testing Records: 905 (20%)
+
+Input Features:
+Numerical Features:
+- age
+- balance
+- campaign
+- previous
+
+Categorical Features:
+- job
+- education
+- housing
+- loan
+
+Target Variable: y
+
+2. VALIDATION RESULTS
+
+Six candidate models were trained and evaluated using the validation dataset.
+
+Model                         Validation F1    Validation ROC-AUC
+
+KNN (k=3)                         0.126                0.553
+KNN (k=5)                         0.132                0.586
+KNN (k=9)                         0.118                0.597
+Decision Tree (depth=3)           0.053                0.646
+Decision Tree (depth=5)           0.068                0.615
+Decision Tree (depth=8)           0.230                0.558
+
+3. BEST MODEL SELECTION
+
+Selected Model: Decision Tree (depth=8)
+
+Best Validation F1-score: 0.230
+
+The Decision Tree model with maximum depth 8 achieved the highest validation F1-score among all six candidate models. Therefore, it was selected as the best model.
+
+4. FINAL TEST RESULTS
+
+The selected Decision Tree model with depth 8 was evaluated on the untouched test dataset.
+
+Confusion Matrix:
+
+[[777  24]
+ [ 91  13]]
+
+Evaluation Metrics:
+
+Precision: 0.351
+Recall: 0.125
+F1-score: 0.184
+ROC-AUC: 0.550
+
+5. RESULT ANALYSIS
+
+The Decision Tree model with depth 8 achieved the highest validation F1-score of 0.230, so it was selected for final testing.
+
+On the test dataset, the model correctly identified 13 customers who subscribed and 777 customers who did not subscribe.
+
+It achieved a precision of 0.351 and a recall of 0.125. This means that the model still has difficulty identifying all customers who are likely to subscribe.
+
+The final test F1-score was 0.184, while the ROC-AUC score was 0.550.
+
+6. CONCLUSION
+
+In this task, six machine learning models were compared using validation data. The Decision Tree model with depth 8 performed best according to the validation F1-score.
+
+The selected model was then evaluated on the test dataset only once. Its performance was better in identifying subscribers than the models in the earlier tasks, but the overall results are still relatively low.
+
+The experiment shows that selecting a model using validation data helps us choose the most suitable model before final testing.
