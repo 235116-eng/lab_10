@@ -1,0 +1,42 @@
+TASK 1: KNN SUBSCRIPTION CLASSIFIER RESULTS
+
+Dataset Information:
+- Total Dataset Rows: 4521
+- Training Records: 3616
+- Testing Records: 905
+- Train/Test Split: 80% / 20%
+- KNN Neighbors (k): 3
+
+CONFUSION MATRIX:
+
+              Predicted
+              No    Yes
+Actual No     756    45
+Actual Yes     97     7
+
+EVALUATION METRICS:
+
+Precision: 0.135
+Recall: 0.067
+F1-score: 0.090
+ROC-AUC: 0.532
+
+FALSE POSITIVE AND FALSE NEGATIVE EXPLANATION:
+
+False Positive (45):
+The model predicts that a customer will subscribe, but the customer actually does not subscribe.
+
+False Negative (97):
+The model predicts that a customer will not subscribe, but the customer actually subscribes.
+
+RESULT ANALYSIS:
+
+The KNN model correctly classified 756 customers who did not subscribe and 7 customers who subscribed.
+
+The precision is 0.135, and the recall is 0.067, which shows that the model has difficulty identifying customers who are likely to subscribe.
+
+The ROC-AUC score is 0.532, indicating weak classification performance.
+
+CONCLUSION:
+
+The KNN model achieved low performance in predicting customer subscriptions. One possible reason is that the dataset contains more customers who did not subscribe than customers who subscribed. Therefore, the model has difficulty identifying the minority class.
