@@ -1,0 +1,62 @@
+TASK 2: DECISION TREE CLASSIFIER RESULTS
+
+Dataset Information:
+- Total Dataset Rows: 4521
+- Training Records: 3616
+- Testing Records: 905
+- Train/Test Split: 80% / 20%
+- Features:
+  - Numerical: balance, campaign
+  - Categorical: education, marital
+
+========================================
+DECISION TREE MODEL 1: MAXIMUM DEPTH = 4
+========================================
+
+Confusion Matrix:
+
+[[800   1]
+ [104   0]]
+
+Precision: 0.000
+Recall: 0.000
+F1-score: 0.000
+ROC-AUC: 0.531
+
+========================================
+DECISION TREE MODEL 2: MAXIMUM DEPTH = 8
+========================================
+
+Confusion Matrix:
+
+[[788  13]
+ [104   0]]
+
+Precision: 0.000
+Recall: 0.000
+F1-score: 0.000
+ROC-AUC: 0.561
+
+========================================
+COMPARISON AND RESULT ANALYSIS
+========================================
+
+1. Decision Tree with Depth 4:
+The model correctly classified 800 customers who did not subscribe. It incorrectly predicted 1 customer as subscribed and failed to identify any actual subscribers.
+
+2. Decision Tree with Depth 8:
+The model correctly classified 788 customers who did not subscribe. It incorrectly predicted 13 customers as subscribed and also failed to identify any actual subscribers.
+
+3. Comparison:
+- Depth 4 ROC-AUC: 0.531
+- Depth 8 ROC-AUC: 0.561
+- Both models achieved 0.000 F1-score.
+- Depth 8 achieved a slightly higher ROC-AUC than depth 4.
+
+CONCLUSION:
+
+Both Decision Tree models performed poorly in identifying customers who subscribed. Neither model correctly identified an actual subscriber.
+
+The model with depth 8 achieved a slightly better ROC-AUC score, but its F1-score remained zero. This indicates that increasing the tree depth did not improve its ability to identify subscribers at the default classification threshold.
+
+The low performance may be related to the imbalance between customers who subscribed and those who did not.
